@@ -260,3 +260,17 @@ accepting it.
 
 The owner accepts the bump by merging it, after reading the diff in
 the pull request.
+
+## Addendum 2026-12-10: pin bumped to f609ec0
+
+Ticket: WSK-00126. Drafted by the nightly upstream sync
+(#95). The GCP pin moves from 85f227e to
+f609ec0c2fb5332640df89cf4f38ba74701da9d4. Named skills changed: `bigquery-ai-ml`, `bigquery-basics`, `bigquery-migration-sql-translator`, `bigquery-observability`, `bigquery-optimization`, `bigquery-troubleshooting`, `bigquery-udfs`, `cloud-build-basics`, `cloud-logging-query-generation`, `cloud-run-alert-configuration`, `cloud-run-basics`, `datalineage-bigquery-asset-impact-analysis`, `datalineage-summary`, `dbt-sf-to-bq-translator`, `gcloud`, `google-cloud-recipe-auth`, `google-cloud-slo-alert-configuration`, `google-cloud-waf-cost-optimization`, `google-cloud-waf-operational-excellence`, `google-cloud-waf-reliability`, `google-cloud-waf-security`, `iam-helper-for-policy-management`, `iam-helper-for-policy-simulator`, `iam-helper-for-privileged-access-management`, `iam-helper-for-troubleshooting`.
+Files changed: 54. Automated scan: 60 risk hits (new-url, telemetry).
+
+No machine read (the diff was too large to read whole),
+so a human must read the diff in the pull request before
+accepting it.
+
+The owner accepts the bump by merging it, after reading the diff in
+the pull request.
