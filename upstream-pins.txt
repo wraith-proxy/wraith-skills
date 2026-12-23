@@ -1,4 +1,4 @@
-SP https://github.com/obra/superpowers - 522986dabe61efd8bee711a6ffe30df679cf6195
+SP https://github.com/obra/superpowers v7.1.0 522986dabe61efd8bee711a6ffe30df679cf6195
 MP https://github.com/mattpocock/skills v1.3.2 d1478fcb140db0b93c0c8df17bcfd311844749d0
 AA https://github.com/msitarzewski/agency-agents - 8ae6164602c95ca78828b148b9052460ee426885
 GS https://github.com/garrytan/gstack v1.91.318.0 1bd2330350a6aa978f5c91de3c0be97004d0617b
