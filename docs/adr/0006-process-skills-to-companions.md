@@ -449,3 +449,17 @@ The directory still held v0.7.1 (`cdb8f6d`) under the same rule after Card H. Th
 ## Addendum 2026-11-09: fallback taken
 
 The hold remained on v0.8.1, so the fallback named in the first addendum was taken: ADR 0007 serves the plugin from `plugin/`.
+
+## Addendum 2026-12-23: pin bumped to 522986d
+
+Ticket: WSK-00132. Drafted by the nightly upstream sync
+(#95). The SP pin moves from 22f0b46 to
+522986dabe61efd8bee711a6ffe30df679cf6195. Named skills changed: `brainstorming`, `executing-plans`, `finishing-a-development-branch`, `requesting-code-review`, `subagent-driven-development`, `systematic-debugging`, `using-git-worktrees`, `writing-plans`, `writing-skills`.
+Files changed: 27. Automated scan: 1 risk hits (new-url).
+
+No machine read (no usable answer from the machine read),
+so a human must read the diff in the pull request before
+accepting it.
+
+The owner accepts the bump by merging it, after reading the diff in
+the pull request.
