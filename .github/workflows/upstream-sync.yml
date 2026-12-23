@@ -91,7 +91,8 @@ jobs:
           git add -u
           type=$(git diff --name-only HEAD | wraith-sync-commit-type)
           git commit --allow-empty -m "👻 $type/WSK-00010: sync upstream ${KEYS:-report only}"
-          git push origin "$branch"
+          # No open sync PR here, so a same-day branch is a failed run's leftover.
+          git push --force origin "$branch"
           # GitHub rejects a PR body over 65536 characters. Drop the diffs
           # then; the drift step still reads the full sync-report.md.
           cp sync-report.md pr-body.md
