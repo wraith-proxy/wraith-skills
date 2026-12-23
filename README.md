@@ -32,30 +32,19 @@ to prod asking *are you sure?*
 
 ## Install
 
-Claude Code or GitHub Copilot CLI, inside a session:
+Claude Code: open [claude.ai/customize/plugins](https://claude.ai/customize/plugins),
+find wraith in the Anthropic directory and select **Add**. It syncs to Claude
+Code on your next session when both use the same claude.ai account (v2.1.273 or
+later). No marketplace to add.
 
-```text
-/plugin marketplace add wraith-proxy/wraith-skills
-```
-
-```text
-/plugin install wraith@wraith-proxy
-```
-
-That's it. There is nothing to configure.
-
-<details>
-<summary>From a terminal instead</summary>
+GitHub Copilot CLI:
 
 ```bash
-claude plugin marketplace add wraith-proxy/wraith-skills
-claude plugin install wraith@wraith-proxy
-
 copilot plugin marketplace add wraith-proxy/wraith-skills
 copilot plugin install wraith@wraith-proxy
 ```
 
-</details>
+That's it. There is nothing to configure.
 
 In Claude Code, skills appear as `/wraith:<skill>` and agents as
 `wraith:<agent>`.
@@ -224,7 +213,7 @@ Claude Code or GitHub Copilot CLI. Nothing else.
 ## Uninstall
 
 ```bash
-claude plugin uninstall wraith@wraith-proxy
+claude plugin disable wraith@synced
 copilot plugin uninstall wraith
 ```
 

@@ -52,6 +52,10 @@ jobs:
             echo "sync_upstream.py failed with exit code $code"
             exit "$code"
           fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: sync-report
+          path: sync-report.md
       - name: Check for open sync PR
         id: open
         if: steps.sync.outputs.code != '0'
@@ -88,9 +92,18 @@ jobs:
           type=$(git diff --name-only HEAD | wraith-sync-commit-type)
           git commit --allow-empty -m "👻 $type/WSK-00010: sync upstream ${KEYS:-report only}"
           git push origin "$branch"
+          # GitHub rejects a PR body over 65536 characters. Drop the diffs
+          # then; the drift step still reads the full sync-report.md.
+          cp sync-report.md pr-body.md
+          if [ "$(wc -m < pr-body.md)" -gt 65000 ]; then
+            sed -i '/^<details>$/,/^<\/details>$/d' pr-body.md
+            run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            printf '\nDiffs omitted. Full report: sync-report artifact on %s\n' \
+              "$run" >> pr-body.md
+          fi
           url=$(gh pr create --head "$branch" \
             --title "👻 $type/WSK-00010: sync upstream ${KEYS:-report only}" \
-            --body-file sync-report.md)
+            --body-file pr-body.md)
           echo "url=$url" >> "$GITHUB_OUTPUT"
       - name: Flag risky syncs
         if: steps.pr.outputs.url != '' && (steps.sync.outputs.code != '10' || steps.evals.outputs.ok == 'false')

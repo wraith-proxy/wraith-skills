@@ -8,12 +8,10 @@ before destructive commands on production.
 
 ## Install
 
-Claude Code:
-
-```bash
-claude plugin marketplace add wraith-proxy/wraith-skills
-claude plugin install wraith@wraith-proxy
-```
+Claude Code: open [claude.ai/customize/plugins](https://claude.ai/customize/plugins),
+find wraith in the Anthropic directory and select **Add**. It syncs to Claude
+Code on your next session when both use the same claude.ai account (v2.1.273 or
+later). No marketplace to add.
 
 GitHub Copilot CLI:
 
