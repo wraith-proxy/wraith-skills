@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.6 (2026-12-23)
+
+### Bug Fixes
+
+- port gstack changes and restore the directory icon (#135)
+
 ## v0.8.5 (2026-12-23)
 
 ### Bug Fixes
