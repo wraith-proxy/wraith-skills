@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.5 (2026-12-23)
+
+### Bug Fixes
+
+- re-vet SP and pin 522986d (#134)
+
 ## v0.8.4 (2026-11-13)
 
 ### Bug Fixes
