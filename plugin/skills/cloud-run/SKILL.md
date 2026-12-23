@@ -18,7 +18,7 @@ Covers images, identity, secrets, limits, rollout, rollback and scheduled dbt jo
 1. Use a Service for request-driven HTTP and a Job for run-to-completion batch work (dbt builds, ingestion). Schedule jobs with Cloud Scheduler calling the Jobs API, or with Workflows when steps depend on each other.
 2. One service account per service or job, granted only what it uses (for dbt: `roles/bigquery.jobUser` on the project and `roles/bigquery.dataEditor` on the datasets it writes). Never the default compute service account.
 3. Secrets come from Secret Manager, referenced by version and mounted as environment variables or files. Never put them in images, env files or plain Terraform variables.
-4. Default to `--no-allow-unauthenticated`. Callers get `roles/run.invoker` or go through IAP. `allUsers` only for endpoints the plan names as public.
+4. Default to `--no-allow-unauthenticated`. Callers get `roles/run.invoker` or go through IAP. `allUsers` or `--no-invoker-iam-check` only for endpoints the plan names as public: both let anyone call the service, and the flag does it past Domain Restricted Sharing.
 5. Images:
    - a base image pinned by digest;
    - `uv sync --frozen`;
@@ -77,7 +77,7 @@ Where they and this skill disagree, this skill wins for identity, secrets, priva
 ## Review checklist
 
 - a dedicated service account
-- no `allUsers` invoker unless the plan says public
+- no `allUsers` invoker or `--no-invoker-iam-check` unless the plan says public
 - secrets from Secret Manager
 - max instances set
 - image deployed by digest
