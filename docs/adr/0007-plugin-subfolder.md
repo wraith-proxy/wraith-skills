@@ -82,3 +82,8 @@ wraith-tooling reads the plugin root from `.claude-plugin/marketplace.json` (`la
 - Only plugin content ships, and `wraith-check-plugin` enforces the allowlist.
 - Two LICENSE copies and two READMEs: the GitHub page at the root, the listing in `plugin/`.
 - The directory review restarts as a new submission.
+
+## Addendum 2026-11-20: G3 closed
+
+- **G3 (Copilot install from `plugin/`):** passed in use. awesome-copilot lists wraith with path `plugin`, pinned to v0.8.3 (`d7e2c3c`, github/awesome-copilot#6348 approved, marketplace PR #6361 merged). `copilot plugin install wraith@awesome-copilot` installs v0.8.3, confirmed with `copilot plugin list`. The Agent Plugins manifest and generated agents under `plugin/` resolve with no extra file.
+- **G7 (directory):** passed. The submission with path `plugin` (follows main) is published in the Anthropic directory, confirmed 2026-12-23.
