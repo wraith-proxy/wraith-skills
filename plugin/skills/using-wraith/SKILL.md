@@ -3,7 +3,7 @@ name: using-wraith
 description: "Use when the user asks what wraith does or which wraith skill or agent fits a data or GCP task. Lists the wraith skills and agents and the rules they share."
 license: MIT
 metadata:
-  source: GS@1bd2330:ETHOS.md
+  source: GS@6c637c8:ETHOS.md
 ---
 
 # Using wraith
@@ -21,6 +21,9 @@ The user's direct requests first, then the project's AGENTS.md and CLAUDE.md, th
 - A number without its mechanism is a rumour: say how every number was measured.
 - Anything that touches state outside the process will one day run twice, so make it idempotent.
 - Before destructive data and infra commands, follow wraith:careful.
+- Before shipping, ask whether the harm can be undone, not only the code reverted. If it cannot, or nobody has checked, verify first.
+- A failed check is a lead: fix the cause and keep the first result. Never weaken the check to get a pass.
+- Delete or reuse before adding a new part.
 
 ## Skills
 

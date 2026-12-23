@@ -3,7 +3,7 @@ name: deploy
 description: "Use when deploying to a shared or production GCP environment: Cloud Run rollouts with traffic splitting, production dbt runs, and the post-deploy watch on errors, latency, freshness and row counts, with the rollback written before traffic moves."
 license: MIT
 metadata:
-  source: GS@1bd2330:land-and-deploy/SKILL.md.tmpl, GS@1bd2330:canary/SKILL.md.tmpl
+  source: GS@6c637c8:land-and-deploy/SKILL.md.tmpl, GS@6c637c8:canary/SKILL.md.tmpl
 ---
 
 # Deploy

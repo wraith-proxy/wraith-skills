@@ -3,7 +3,7 @@ name: plan-data-review
 description: "Use after a plan touches data: new or changed dbt models, ODCS contracts, BigQuery tables, pipelines or backfills. Reviews grain, keys, contract changes, ds snapshots versus SCD2, idempotency, partitioning, cost, personal data and rollback, then records findings and a verdict in the plan."
 license: MIT
 metadata:
-  source: GS@1bd2330:plan-eng-review/SKILL.md.tmpl
+  source: GS@6c637c8:plan-eng-review/SKILL.md.tmpl
 ---
 
 # Plan Data Review
@@ -38,6 +38,8 @@ Append `## Data review (<YYYY-MM-DD>)` to the plan, containing:
 | Severity | Item | Finding | Required change |
 |---|---|---|---|
 | blocker, should or nit | checklist number | what the plan says or omits | the edit to the plan |
+
+A finding names the concrete harm it prevents. Never require a restriction without one.
 
 Then one verdict line: `Verdict: READY`, `Verdict: READY WITH CHANGES` or `Verdict: NOT READY`.
 

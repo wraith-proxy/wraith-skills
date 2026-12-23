@@ -3,7 +3,7 @@ name: plan-infra-review
 description: "Use after a plan touches GCP infrastructure: Cloud Run services or jobs, Terraform, IAM, networking, secrets, schedulers or CI deploys. Reviews identity, ingress, secrets, state ownership, rollout and rollback, limits, observability, cost and blast radius, then records findings and a verdict in the plan."
 license: MIT
 metadata:
-  source: GS@1bd2330:plan-eng-review/SKILL.md.tmpl
+  source: GS@6c637c8:plan-eng-review/SKILL.md.tmpl
 ---
 
 # Plan Infra Review
@@ -38,6 +38,8 @@ Append `## Infra review (<YYYY-MM-DD>)` to the plan, containing:
 | Severity | Item | Finding | Required change |
 |---|---|---|---|
 | blocker, should or nit | checklist number | what the plan says or omits | the edit to the plan |
+
+A finding names the concrete harm it prevents. Never require a restriction without one.
 
 Then one verdict line: `Verdict: READY`, `Verdict: READY WITH CHANGES` or `Verdict: NOT READY`.
 
