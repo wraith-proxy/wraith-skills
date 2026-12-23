@@ -3,7 +3,7 @@ name: careful
 description: "Use when the user asks for extra caution, is about to work against production, or is about to run a destructive command such as terraform destroy, bq rm, a gcloud delete, DROP TABLE, a dbt full refresh or a force push. Makes the agent stop and confirm first."
 license: MIT
 metadata:
-  source: "GS@1bd2330:careful/SKILL.md.tmpl"
+  source: "GS@6c637c8:careful/SKILL.md.tmpl"
 ---
 
 # Careful
@@ -35,9 +35,17 @@ wraith stops the command.
 | dbt-full-refresh-mcp | The same full refresh requested through an MCP call |
 | dbt-prod-target | Any dbt command or MCP call aimed at the production target |
 | git-force-push | A git push with force or force-with-lease |
+| git-remote-delete | Deleting a remote branch or tag with git push |
 | git-reset-hard | A git hard reset, which discards local changes |
 | git-clean-force | A forced git clean, which deletes untracked files |
+| git-discard | A git restore, checkout of paths or stash drop with work to lose, or a forced worktree removal |
+| git-history-rewrite | filter-branch, filter-repo, BFG or expiring the reflog |
 | git-branch-force-delete | Force-deleting a git branch |
 | rm-root-or-home | Recursive rm of the filesystem root or the home directory |
+| delete-outside-repo | Any other rm or find delete outside the repository |
+
+Check each command in a chain on its own, including after `&&`, `sudo` or `xargs` and inside `bash -c`.
+
+Scratch and build output need no approval: paths under `/tmp` or a `mktemp` folder, `node_modules`, `dist`, `__pycache__` and the like. A path containing `..` is never scratch.
 
 This rule is not a security boundary.

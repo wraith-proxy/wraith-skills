@@ -36,7 +36,7 @@ SOFTWARE.
 ## AA
 
 - URL: https://github.com/msitarzewski/agency-agents
-- Commit: b859c515d813efcfc4755d3471dd9e7686c7706d
+- Commit: b279797b8f4427a466657b6e051cc329c1374a5b
 - License: MIT
 - Copyright: Copyright (c) 2025 AgentLand Contributors
 
@@ -67,7 +67,8 @@ SOFTWARE.
 ## GS
 
 - URL: https://github.com/garrytan/gstack
-- Commit: 1bd2330350a6aa978f5c91de3c0be97004d0617b
+- Commit: 6c637c8bfdf708b5e9b94377665d4931fac155fd
+- Note: parts of security-audit come from `cso/SKILL.md.tmpl` at 1bd2330350a6aa978f5c91de3c0be97004d0617b, which upstream has since removed.
 - License: MIT
 - Copyright: Copyright (c) 2026 Garry Tan
 

@@ -3,7 +3,7 @@ name: qa
 description: "Use after implementation and review, before shipping. Proves a data change against a dev target (build, tests, contract checks, comparison with production, freshness) or an infrastructure change (plan review, no-traffic revision smoke test, logs) and writes an evidence report with a verdict."
 license: MIT
 metadata:
-  source: GS@1bd2330:qa/SKILL.md.tmpl
+  source: GS@6c637c8:qa/SKILL.md.tmpl
 ---
 
 # QA
