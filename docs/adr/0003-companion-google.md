@@ -274,3 +274,17 @@ accepting it.
 
 The owner accepts the bump by merging it, after reading the diff in
 the pull request.
+
+## Addendum 2026-12-24: pin bumped to 1b23be6
+
+Ticket: WSK-00137. Drafted by the nightly upstream sync
+(#95). The GCP pin moves from 1e081a7 to
+1b23be6297ecd234c1c6844b7222c5c2239a0c98. Named skills changed: `google-cloud-slo-alert-configuration`.
+Files changed: 2. Automated scan: no risk hits.
+
+No machine read (no usable answer from the machine read),
+so a human must read the diff in the pull request before
+accepting it.
+
+The owner accepts the bump by merging it, after reading the diff in
+the pull request.

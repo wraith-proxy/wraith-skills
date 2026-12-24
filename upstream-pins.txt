@@ -3,5 +3,5 @@ MP https://github.com/mattpocock/skills v1.3.2 d1478fcb140db0b93c0c8df17bcfd3118
 AA https://github.com/msitarzewski/agency-agents - b279797b8f4427a466657b6e051cc329c1374a5b
 GS https://github.com/garrytan/gstack v1.113.3.0 6c637c8bfdf708b5e9b94377665d4931fac155fd
 DBT https://github.com/dbt-labs/dbt-agent-skills - b8facde20b7a92c40ce3e6b86b71c4b92aa44040
-GCP https://github.com/google/skills - 1e081a7ac3b3b7dcc75d368f6bdef2eb1ffebc89
+GCP https://github.com/google/skills - 1b23be6297ecd234c1c6844b7222c5c2239a0c98
 TF https://github.com/hashicorp/agent-skills - 5e30fa5c867ba6777c37e4206babfd08049c396f
