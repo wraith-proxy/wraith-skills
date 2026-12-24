@@ -1,6 +1,6 @@
 SP https://github.com/obra/superpowers v7.1.0 522986dabe61efd8bee711a6ffe30df679cf6195
 MP https://github.com/mattpocock/skills v1.3.2 d1478fcb140db0b93c0c8df17bcfd311844749d0
-AA https://github.com/msitarzewski/agency-agents - b279797b8f4427a466657b6e051cc329c1374a5b
+AA https://github.com/msitarzewski/agency-agents - 20fd2f1b9838dca07b0946d2665d101e43c1a465
 GS https://github.com/garrytan/gstack v1.113.3.0 6c637c8bfdf708b5e9b94377665d4931fac155fd
 DBT https://github.com/dbt-labs/dbt-agent-skills - b8facde20b7a92c40ce3e6b86b71c4b92aa44040
 GCP https://github.com/google/skills - 1e081a7ac3b3b7dcc75d368f6bdef2eb1ffebc89
